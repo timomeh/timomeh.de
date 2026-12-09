@@ -11,7 +11,7 @@
     "@astrojs/node": "11.1.11",
     "@astrojs/react": "7.1.5",
     "@keystatic/astro": "6.0.0",
-    "@keystatic/core": "0.6.9",
+    "@keystatic/core": "0.6.10",
     "astro": "7.4.8",
     "lucide-react": "1.71.0",
     "react": "19.3.1",
