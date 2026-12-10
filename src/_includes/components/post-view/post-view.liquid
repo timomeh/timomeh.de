@@ -11,5 +11,12 @@
     <div class="body">
       <blog-prose data-component>{{ post.html }}</blog-prose>
     </div>
+    <footer class="post-details">
+      <div>Posted at: <time datetime="{{ post.publishedAt | dateIso }}">{{ post.publishedAt | dateIso }}</time></div>
+      {% if post.updatedAt %}
+        <div>Updated at: <time datetime="{{ post.updatedAt | dateIso }}">{{ post.updatedAt | dateIso }}</time></div>
+      {% endif %}
+      <div>Comment: <a href="mailto:hello@timomeh.de">hello@timomeh.de</a></div>
+    </footer>
   </article>
 </blog-post-view>
